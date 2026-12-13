@@ -1,0 +1,51 @@
+{
+  "name": "tma-game-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Telegram Mini App game starter: canvas game loop, Telegram Stars payments, a verified leaderboard, haptics, fullscreen and safe areas.",
+  "keywords": [
+    "telegram",
+    "telegram-mini-app",
+    "telegram-web-app",
+    "twa",
+    "tma",
+    "telegram-stars",
+    "game",
+    "gamedev",
+    "starter",
+    "template",
+    "vite",
+    "typescript"
+  ],
+  "author": "Çağatay Lüleci <cagatay@otoemsal.com> (https://github.com/cagatyllc)",
+  "license": "MIT",
+  "homepage": "https://github.com/cagatyllc/tma-game-starter#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cagatyllc/tma-game-starter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cagatyllc/tma-game-starter/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:client": "vite",
+    "dev:server": "tsx watch server/main.ts",
+    "build": "vite build && tsc -p tsconfig.server.json",
+    "start": "node dist-server/server/main.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.server.json && tsc --noEmit -p tsconfig.test.json",
+    "test": "vitest run",
+    "assets": "node scripts/build-assets.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

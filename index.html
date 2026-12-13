@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+  tma-game-starter
+  Copyright (c) 2026 Çağatay Lüleci (cagatyllc)
+  Licensed under the MIT License. See LICENSE in the project root.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark light" />
+    <title>Drift · Telegram Mini App game</title>
+    <!-- Must load before the app. It defines window.Telegram.WebApp. -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="icon" href="/icon.svg" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="Game"></canvas>
+
+    <div id="hud" class="hud" hidden>
+      <div class="hud-score"><span id="hud-score">0</span></div>
+      <div class="hud-shards"><span class="shard-icon"></span><span id="hud-shards">0</span></div>
+    </div>
+
+    <section id="menu" class="screen">
+      <h1 class="logo">DRIFT</h1>
+      <p class="tagline">Steer through the void. Collect shards. Don't touch the rocks.</p>
+      <p class="best">Best <strong id="menu-best">0</strong></p>
+      <div class="stack">
+        <button id="btn-play" class="btn primary">Play</button>
+        <button id="btn-board" class="btn">Leaderboard</button>
+      </div>
+      <div class="toggles">
+        <button id="btn-haptics" class="chip" aria-pressed="true">Vibration: on</button>
+        <button id="btn-fullscreen" class="chip" hidden>Fullscreen</button>
+      </div>
+      <p id="offline" class="hint" hidden>Offline: scores stay on this device.</p>
+    </section>
+
+    <section id="over" class="screen" hidden>
+      <h2>Crashed</h2>
+      <p class="big-score" id="over-score">0</p>
+      <p class="badge" id="over-badge" hidden>New best!</p>
+      <p class="hint" id="over-rank"></p>
+      <div class="stack">
+        <button id="btn-revive" class="btn primary">Revive for ⭐ 3</button>
+        <button id="btn-again" class="btn">Play again</button>
+        <button id="btn-share" class="btn" hidden>Challenge a friend</button>
+        <button id="btn-menu" class="btn ghost">Menu</button>
+      </div>
+    </section>
+
+    <section id="board" class="screen" hidden>
+      <h2>Leaderboard</h2>
+      <ol id="board-list" class="board"></ol>
+      <p class="hint" id="board-you"></p>
+      <button id="btn-board-close" class="btn ghost">Back</button>
+    </section>
+
+    <div id="toast" class="toast" role="status" hidden></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
