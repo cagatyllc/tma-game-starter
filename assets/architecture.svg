@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520">
+  <defs>
+  <radialGradient id="shardGlow">
+    <stop offset="0" stop-color="#91EAE4" stop-opacity="0.45"/>
+    <stop offset="1" stop-color="#91EAE4" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="voidGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#05060f"/>
+    <stop offset="1" stop-color="#0b1030"/>
+  </linearGradient>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7F7FD5"/>
+    <stop offset="0.5" stop-color="#86A8E7"/>
+    <stop offset="1" stop-color="#91EAE4"/>
+  </linearGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+  </filter></defs>
+  <rect width="1240" height="520" rx="22" fill="#0d1117"/>
+  <text x="40" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="24" fill="#e6edf3">How the pieces talk</text>
+  <text x="40" y="80" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b98b8">The client never decides who the player is or what they own. The server checks Telegram's signature and keeps the score.</text>
+
+  
+  <g filter="url(#soft)">
+    <rect x="40" y="120" width="290" height="340" rx="18" fill="#11182a" stroke="#2a3350"/>
+  </g>
+  <rect x="40" y="120" width="290" height="6" rx="3" fill="#7F7FD5"/>
+  <text x="62" y="164" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#e6edf3">Mini App (client)</text>
+  <text x="62" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">src/game/     sim, render</text><text x="62" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">src/engine/   loop, input</text><text x="62" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">src/telegram/ theme, viewport,</text><text x="62" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">              haptics, storage,</text><text x="62" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">              payments</text><text x="62" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">src/api/      typed fetch</text><text x="62" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve"></text><text x="62" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">Vite · TypeScript · Canvas 2D</text>
+  
+  <g filter="url(#soft)">
+    <rect x="475" y="120" width="290" height="340" rx="18" fill="#11182a" stroke="#2a3350"/>
+  </g>
+  <rect x="475" y="120" width="290" height="6" rx="3" fill="#91EAE4"/>
+  <text x="497" y="164" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#e6edf3">Game server</text>
+  <text x="497" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">app.ts       routes</text><text x="497" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">initData.ts  HMAC check</text><text x="497" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">webhook.ts   Stars</text><text x="497" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">store.ts     JSON file</text><text x="497" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">score.ts     anti-cheat</text><text x="497" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve"></text><text x="497" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve"></text><text x="497" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">node:http · no framework</text>
+  
+  <g filter="url(#soft)">
+    <rect x="910" y="120" width="290" height="340" rx="18" fill="#11182a" stroke="#2a3350"/>
+  </g>
+  <rect x="910" y="120" width="290" height="6" rx="3" fill="#2AABEE"/>
+  <text x="932" y="164" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#e6edf3">Telegram</text>
+  <text x="932" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">Mini App container</text><text x="932" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">  initData, theme, insets</text><text x="932" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">  haptics, CloudStorage</text><text x="932" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">  native payment sheet</text><text x="932" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve"></text><text x="932" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">Bot API</text><text x="932" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">  createInvoiceLink</text><text x="932" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#8b98b8" xml:space="preserve">  webhook updates</text>
+
+  <line x1="338" y1="200" x2="467" y2="200" stroke="#86A8E7" stroke-width="2" stroke-dasharray="0"/><polygon points="467,200 457,194 457,206" fill="#86A8E7"/>
+    <text x="402.5" y="190" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle">tma &lt;initData&gt;</text>
+    <text x="402.5" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#8b98b8" text-anchor="middle">on every request</text>
+  <line x1="338" y1="280" x2="467" y2="280" stroke="#86A8E7" stroke-width="2" stroke-dasharray="0"/><polygon points="467,280 457,274 457,286" fill="#86A8E7"/>
+    <text x="402.5" y="270" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle">run result</text>
+    <text x="402.5" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#8b98b8" text-anchor="middle">/runs/:id/finish</text>
+  <line x1="338" y1="360" x2="467" y2="360" stroke="#91EAE4" stroke-width="2" stroke-dasharray="6 5"/><polygon points="338,360 348,354 348,366" fill="#91EAE4"/>
+    <text x="402.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle">invoice link</text>
+    <text x="402.5" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#8b98b8" text-anchor="middle">/api/invoice</text>
+  <line x1="773" y1="200" x2="902" y2="200" stroke="#86A8E7" stroke-width="2" stroke-dasharray="0"/><polygon points="902,200 892,194 892,206" fill="#86A8E7"/>
+    <text x="837.5" y="190" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle">createInvoiceLink</text>
+    <text x="837.5" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#8b98b8" text-anchor="middle">currency XTR</text>
+  <line x1="773" y1="280" x2="902" y2="280" stroke="#f2cc60" stroke-width="2" stroke-dasharray="6 5"/><polygon points="773,280 783,274 783,286" fill="#f2cc60"/>
+    <text x="837.5" y="270" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle">payment updates</text>
+    <text x="837.5" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#8b98b8" text-anchor="middle">webhook</text>
+  <line x1="773" y1="360" x2="902" y2="360" stroke="#86A8E7" stroke-width="2" stroke-dasharray="0"/><polygon points="902,360 892,354 892,366" fill="#86A8E7"/>
+    <text x="837.5" y="350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle">setWebhook</text>
+    <text x="837.5" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12" fill="#8b98b8" text-anchor="middle">secret_token</text>
+
+  <path d="M185 460 C 185 500, 1055 500, 1055 460" fill="none" stroke="#2AABEE" stroke-width="2" stroke-dasharray="6 5"/>
+  <polygon points="185,460 179,472 191,472" fill="#2AABEE"/>
+  <text x="620" y="508" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle">openInvoice(url) shows Telegram's own Stars sheet inside the app</text>
+</svg>

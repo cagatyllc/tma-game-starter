@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 604" width="1200" height="604">
+  <rect width="1200" height="604" rx="22" fill="#0d1117"/>
+  <text x="40" y="46" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="24" fill="#e6edf3">Buying a revive with Telegram Stars</text>
+  <rect x="55" y="70" width="150" height="40" rx="10" fill="#11182a" stroke="#2a3350"/>
+  <text x="130" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="16" fill="#e6edf3" text-anchor="middle">Player</text>
+  <line x1="130" y1="110" x2="130" y2="574" stroke="#2a3350" stroke-width="2" stroke-dasharray="4 6"/><rect x="355" y="70" width="150" height="40" rx="10" fill="#11182a" stroke="#2a3350"/>
+  <text x="430" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="16" fill="#e6edf3" text-anchor="middle">Mini App</text>
+  <line x1="430" y1="110" x2="430" y2="574" stroke="#2a3350" stroke-width="2" stroke-dasharray="4 6"/><rect x="685" y="70" width="150" height="40" rx="10" fill="#11182a" stroke="#2a3350"/>
+  <text x="760" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="16" fill="#e6edf3" text-anchor="middle">Your server</text>
+  <line x1="760" y1="110" x2="760" y2="574" stroke="#2a3350" stroke-width="2" stroke-dasharray="4 6"/><rect x="985" y="70" width="150" height="40" rx="10" fill="#11182a" stroke="#2a3350"/>
+  <text x="1060" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="16" fill="#e6edf3" text-anchor="middle">Telegram</text>
+  <line x1="1060" y1="110" x2="1060" y2="574" stroke="#2a3350" stroke-width="2" stroke-dasharray="4 6"/>
+  <circle cx="130" cy="150" r="4" fill="#e6edf3"/>
+  <line x1="130" y1="150" x2="418" y2="150" stroke="#e6edf3" stroke-width="2"/>
+  <polygon points="426,150 415,144 415,156" fill="#e6edf3"/>
+  <rect x="173.5" y="123" width="213" height="20" rx="6" fill="#0d1117"/>
+  <text x="280" y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">1.</tspan> taps "Revive for 3 Stars"</text><circle cx="430" cy="196" r="4" fill="#86A8E7"/>
+  <line x1="430" y1="196" x2="748" y2="196" stroke="#86A8E7" stroke-width="2"/>
+  <polygon points="756,196 745,190 745,202" fill="#86A8E7"/>
+  <rect x="429.29999999999995" y="169" width="331.40000000000003" height="20" rx="6" fill="#0d1117"/>
+  <text x="595" y="184" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">2.</tspan> POST /api/invoice { productId: "revive" }</text><circle cx="760" cy="242" r="4" fill="#86A8E7"/>
+  <line x1="760" y1="242" x2="1048" y2="242" stroke="#86A8E7" stroke-width="2"/>
+  <polygon points="1056,242 1045,236 1045,248" fill="#86A8E7"/>
+  <rect x="703.6" y="215" width="412.8" height="20" rx="6" fill="#0d1117"/>
+  <text x="910" y="230" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">3.</tspan> createInvoiceLink · currency XTR · payload revive:42</text><circle cx="430" cy="288" r="4" fill="#86A8E7"/>
+  <line x1="430" y1="288" x2="1048" y2="288" stroke="#86A8E7" stroke-width="2"/>
+  <polygon points="1056,288 1045,282 1045,294" fill="#86A8E7"/>
+  <rect x="586.7" y="261" width="316.6" height="20" rx="6" fill="#0d1117"/>
+  <text x="745" y="276" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">4.</tspan> openInvoice(url) · native payment sheet</text><circle cx="1060" cy="334" r="4" fill="#f2cc60"/>
+  <line x1="1060" y1="334" x2="772" y2="334" stroke="#f2cc60" stroke-width="2"/>
+  <polygon points="764,334 775,328 775,340" fill="#f2cc60"/>
+  <rect x="681.4" y="307" width="457.20000000000005" height="20" rx="6" fill="#0d1117"/>
+  <text x="910" y="322" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">5.</tspan> pre_checkout_query · check price and buyer, answer in 10 s</text><circle cx="1060" cy="380" r="4" fill="#7ee787"/>
+  <line x1="1060" y1="380" x2="772" y2="380" stroke="#7ee787" stroke-width="2"/>
+  <polygon points="764,380 775,374 775,386" fill="#7ee787"/>
+  <rect x="725.8" y="353" width="368.40000000000003" height="20" rx="6" fill="#0d1117"/>
+  <text x="910" y="368" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">6.</tspan> successful_payment · credit once per charge id</text><circle cx="1060" cy="426" r="4" fill="#86A8E7"/>
+  <line x1="1060" y1="426" x2="442" y2="426" stroke="#86A8E7" stroke-width="2"/>
+  <polygon points="434,426 445,420 445,432" fill="#86A8E7"/>
+  <rect x="649.6" y="399" width="190.8" height="20" rx="6" fill="#0d1117"/>
+  <text x="745" y="414" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">7.</tspan> invoice status: "paid"</text><circle cx="430" cy="472" r="4" fill="#86A8E7"/>
+  <line x1="430" y1="472" x2="748" y2="472" stroke="#86A8E7" stroke-width="2"/>
+  <polygon points="756,472 745,466 745,478" fill="#86A8E7"/>
+  <rect x="396" y="445" width="398" height="20" rx="6" fill="#0d1117"/>
+  <text x="595" y="460" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">8.</tspan> POST /api/revives/consume (retries until credited)</text><circle cx="430" cy="518" r="4" fill="#e6edf3"/>
+  <line x1="430" y1="518" x2="142" y2="518" stroke="#e6edf3" stroke-width="2"/>
+  <polygon points="134,518 145,512 145,524" fill="#e6edf3"/>
+  <rect x="158.7" y="491" width="242.60000000000002" height="20" rx="6" fill="#0d1117"/>
+  <text x="280" y="506" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan fill="#8b98b8">9.</tspan> ship comes back with a shield</text>
+</svg>
